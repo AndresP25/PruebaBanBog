@@ -1,4 +1,0 @@
-Nombre_Cliente,Ciudad_Cliente,Transaccion_Id,Fecha_Transaccion,Tipo,Cv_Monto
-Ana Torres,Bogotá,1001,20240302,COMPRA,50000.0
-Juan Pérez,Medellín,1002,20240303,ABONO,30000.0
-Carlos López,Cali,1005,20240306,COMPRA,25000.0
